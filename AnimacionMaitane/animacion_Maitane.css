@@ -1,0 +1,54 @@
+#fabrica {
+    display: flex;
+    align-items: flex-start;
+    gap: 125px;
+}
+
+#recepcion, #control_calidad, #montaje {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#montaje img {
+    width: 300px;
+    height: 81px;
+}
+
+#revision {
+    width: 30px;
+    margin: 100px auto;
+    min-height: 200px;
+    min-width: 420px;
+}
+
+.puesto {
+    border: 2px solid black;
+    position: relative;
+    border-radius: 10px;
+    background-color: aliceblue;
+    min-height: 200px;
+    text-align: center;
+}
+
+#recepcion::after, #control_calidad::after {
+    content: "➜";
+    position: absolute;
+    right: -125px;
+    width: 125px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 35px;
+    color: black;
+}
+
+#control_calidad::before {
+    content: "➜";
+    position: absolute;
+    top: calc(100% + 50px);
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(90deg);
+    font-size: 35px;
+    color: black;
+}
