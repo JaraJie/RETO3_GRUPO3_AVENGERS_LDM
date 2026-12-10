@@ -1,7 +1,43 @@
+/* ESTILOS GENERALES */
+body{
+    margin: 0;
+    padding: 25px;
+    font-family: Arial, sans-serif;
+    background-color: #FAFAFA;
+    color: #101D3D;
+}
+
+
+
+/* CABECERA */
+#cabecera {
+    background-color: #E8EAF2;
+    padding: 25px;
+    border-left: 8px solid #CF0819;
+    border-bottom: 4px solid #CF0819;
+}
+
+#cabecera h1 {
+    font-size: 36px;
+    font-style: italic;
+    margin: 0;
+}
+
+#cabecera h2 {
+    font-size: 20px;
+    font-style: italic;
+    margin: 10px 0 0;
+    color: #CF0819;
+}
+
+
+
+/* ANIMACION */
 #fabrica {
     display: flex;
     align-items: flex-start;
     gap: 125px;
+    margin-top: 40px;
 }
 
 #recepcion, #control_calidad, #montaje {
@@ -11,27 +47,25 @@
     text-align: center;
 }
 
-#montaje img {
-    width: 300px;
-    height: 81px;
-}
-
 #revision {
     width: 30px;
     margin: 100px auto;
     min-height: 200px;
-    min-width: 420px;
+    min-width: 350px;
 }
 
 .puesto {
-    border: 2px solid black;
     position: relative;
+    background-color: #E8EAF2;
     border-radius: 10px;
-    background-color: aliceblue;
+    border-top: 5px solid #101D3D;
     min-height: 200px;
     text-align: center;
+    padding: 20px;
 }
 
+
+/*FLECHAS*/
 #recepcion::after, #control_calidad::after {
     content: "➜";
     position: absolute;
@@ -40,7 +74,7 @@
     top: 50%;
     transform: translateY(-50%);
     font-size: 35px;
-    color: black;
+    color: #CF0819;
 }
 
 #control_calidad::before {
@@ -50,5 +84,25 @@
     left: 50%;
     transform: translate(-50%, -50%) rotate(90deg);
     font-size: 35px;
-    color: black;
+    color: #CF0819;
+}
+
+/*IMAGENES*/
+#montaje img {
+    width: 300px;
+    height: 81px;
+}
+
+#ruedas img {
+    width: 75px;
+    height: 75px;
+}
+
+.rueda {
+    position: absolute;
+    visibility: hidden;
+}
+
+.rueda.visible {
+    visibility: visible;
 }
