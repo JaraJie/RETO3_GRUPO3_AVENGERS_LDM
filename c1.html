@@ -12,7 +12,6 @@
       border: 2px solid black;
       background: whitesmoke;
     }
-
     .cinta {
       position: absolute;
       left: 0;
@@ -21,7 +20,6 @@
       height: 40px;
       background: repeating-linear-gradient(120deg, black 0 40px, gray 40px 60px);
     }
-
     .maquina {
       position: absolute;
       top: 30px;
@@ -31,71 +29,23 @@
       border: 10px solid rgb(66, 66, 66);
       border-radius: 10px;
     }
-
-    /* Puente y cable de la grúa sobre la zona de montaje. */
-    .grua {
+    /* Solo queda la cuerda que sujeta la carrocería. */
+    .cuerda {
       position: absolute;
-      z-index: 3;
-      top: 12px;
-      left: calc(50% - 175px);
-      width: 350px;
-      height: 210px;
-      pointer-events: none;
-    }
-    .grua-viga {
-      position: absolute;
+      z-index: 4;
       top: 0;
-      left: 0;
-      width: 100%;
-      height: 14px;
-      border: 3px solid #444;
-      border-radius: 5px;
-      background: repeating-linear-gradient(90deg, #f3b51b 0 28px, #333 28px 34px);
-      box-sizing: border-box;
-    }
-    .grua-pata {
-      position: absolute;
-      top: 0;
-      width: 12px;
-      height: 190px;
-      background: #555;
-      border: 2px solid #333;
-      box-sizing: border-box;
-    }
-    .grua-pata.izquierda { left: 8px; }
-    .grua-pata.derecha { right: 8px; }
-    .carro-grua {
-      position: absolute;
-      top: 9px;
-      left: 47%;
-      width: 34px;
-      height: 18px;
-      border: 3px solid #333;
-      border-radius: 4px;
-      background: #f3b51b;
-      box-sizing: border-box;
-    }
-    .cable {
-      position: absolute;
-      top: 25px;
-      left: calc(47% + 15px);
+      left: calc(50% - 1px);
       width: 3px;
-      height: 0;
+      height: 42px;
       background: #333;
-      animation: soltar-cable 10s linear infinite;
+      animation: cuerda 10s linear infinite;
     }
-    .gancho {
+    .chasis {
       position: absolute;
-      top: 22px;
-      left: calc(47% + 9px);
-      width: 15px;
-      height: 10px;
-      border: 3px solid #333;
-      border-top: 0;
-      border-radius: 0 0 10px 10px;
-      animation: mover-gancho 10s linear infinite;
+      left: 10%;
+      bottom: 0;
+      width: 80%;
     }
-
     .coche {
       position: absolute;
       z-index: 2;
@@ -105,62 +55,57 @@
       transform: scaleX(-1);
       animation: recorrido 10s linear infinite;
     }
-
     .coche img { position: absolute; display: block; }
-
-    .chasis {
-      left: 10%;
-      bottom: 0;
-      width: 80%;
-    }
-
-    .carroceria {
-      top: 0;
-      left: 2%;
-      width: 100%;
-      height: 100%;
-      transform-origin: 50% 0;
-      animation: bajar-carroceria 10s linear infinite;
-    }
-
     .rueda {
       top: 57%;
       width: 17%;
       transform-origin: center;
-      animation: poner-ruedas 10s linear infinite, girar-ruedas 10s linear infinite;
+      animation: girar-ruedas 10s linear infinite;
     }
     .delantera { left: 15%; }
-    .trasera   { left: 73%; }
+    .trasera { left: 73%; }
+    .carroceria {
+      position: absolute;
+      z-index: 3;
+      left: calc(50% - 150px);
+      bottom: 120px;
+      width: 300px;
+      height: auto;
+      transform: scaleX(-1) translateY(-145px);
+      transform-origin: center top;
+      animation: montar-y-salir 10s linear infinite;
+    }
 
     @keyframes recorrido {
       0% { left: -320px; }
-      18%, 60% { left: calc(50% - 150px); }
+      25%, 55% { left: calc(50% - 150px); }
       100% { left: 100%; }
     }
-    @keyframes bajar-carroceria {
-      0%, 15% { transform: translateY(-155px); opacity: 1; }
-      18% { transform: translateY(0); opacity: 1; }
-      100% { transform: translateY(0); opacity: 1; }
-    }
-    @keyframes poner-ruedas {
-      0%, 24% { transform: scale(0); }
-      30%, 100% { transform: scale(1); }
+    @keyframes montar-y-salir {
+      0%, 38% {
+        left: calc(50% - 150px);
+        transform: scaleX(-1) translateY(-145px);
+      }
+      48%, 55% {
+        left: calc(50% - 150px);
+        transform: scaleX(-1) translateY(0);
+      }
+      100% {
+        left: 100%;
+        transform: scaleX(-1) translateY(0);
+      }
     }
     @keyframes girar-ruedas {
-      0%, 60% { rotate: 0deg; }
-      100% { rotate: 1080deg; }
+      0%, 55% { rotate: 0deg; }
+      100% { rotate: -1080deg; }
     }
-    @keyframes soltar-cable {
-      0%, 8% { height: 70px; }
-      18%, 100% { height: 155px; }
+    @keyframes cuerda {
+      0%, 38% { height: 42px; opacity: 1; }
+      48%, 55% { height: 188px; opacity: 1; }
+      58%, 100% { height: 188px; opacity: 0; }
     }
-    @keyframes mover-gancho {
-      0%, 8% { top: 92px; }
-      18%, 100% { top: 177px; }
-    }
-
     @media (prefers-reduced-motion: reduce) {
-      .coche, .carroceria, .rueda, .cable, .gancho { animation-duration: 20s; }
+      .coche, .carroceria, .rueda, .cuerda { animation-duration: 20s; }
     }
   </style>
 </head>
@@ -169,20 +114,13 @@
   <div class="pista">
     <div class="cinta"></div>
     <div class="maquina"></div>
-    <div class="grua" aria-hidden="true">
-      <div class="grua-viga"></div>
-      <div class="grua-pata izquierda"></div>
-      <div class="grua-pata derecha"></div>
-      <div class="carro-grua"></div>
-      <div class="cable"></div>
-      <div class="gancho"></div>
-    </div>
+    <div class="cuerda" aria-hidden="true"></div>
     <div class="coche">
       <img class="chasis" src="base_chasis.png" alt="Chasis">
-      <img class="carroceria" src="carroceria_roja.png" alt="Carrocería">
       <img class="rueda delantera" src="Rueda.png" alt="Rueda delantera">
       <img class="rueda trasera" src="Rueda.png" alt="Rueda trasera">
     </div>
+    <img class="carroceria" src="carroceria_roja.png" alt="Carrocería suspendida por una cuerda">
   </div>
 </body>
 </html>
