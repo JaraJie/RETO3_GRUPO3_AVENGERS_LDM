@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        #fabrica {
+            display: flex;
+            align-items: flex-start;
+            gap: 125px;
+        }
+        #recepcion, #control_calidad, #montaje {
+            flex: 1;
+            min-width: 0;
+            box-sizing: border-box;
+            text-align: center;
+        }
+
+        #montaje img {
+            width: 300px;
+            height: 81px;
+        }
+
+        #revision {
+            width: 30px;
+            margin: 100px auto;
+            min-height: 200px;
+            min-width: 420px;
+        }
+
+        .puesto {
+            border: 2px solid black;
+            position: relative;
+            border-radius: 10px;
+            background-color: aliceblue;
+            min-height: 200px;
+            text-align: center;
+        }
+
+        #recepcion::after, #control_calidad::after {
+            content: "➜";
+            position: absolute;
+            right: -125px;
+            width: 125px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 35px;
+            color: black;
+        }
+
+        #control_calidad::before {
+            content: "➜";
+            position: absolute;
+            top: calc(100% + 50px);
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(90deg);
+            font-size: 35px;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Animacion para el concurso</h1>
+    <h2>Maitane</h2>
+    <br>
+    <br>
+
+
+    <div id="fabrica">
+        <div class="puesto" id="recepcion">
+            <h3>Recepcion</h3>
+        </div>
+
+        <div class="puesto" id="control_calidad">
+            <h3>Control de calidad</h3>
+        </div>
+
+        <div class="puesto" id="montaje">
+            <h3>Montaje</h3>
+            <div class="coche">
+                <img src="FotosMaitane/carroceria.png" alt="Carroceria de Rayo Macqueen sin ruedas">
+            </div>
+        </div>
+    </div>
+
+    <div class="puesto" id="revision">
+        <h3>Revision de piezas defectuosas</h3>
+    </div>
+
+</body>
+</html>
