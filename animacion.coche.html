@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Simple Car Canvas</title>
+  <style>
+    body { display:flex; align-items:center; justify-content:center; height:100vh; margin:0; background:#f0f0f0; }
+    canvas { background: #fff; border:1px solid #ccc; }
+  </style>
+</head>     
+<body>
+  <canvas id="canvas" width="700" height="300"></canvas>
+  <script>
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+    let x = -80;
+
+    function drawCar(x, y, hasWheels) {
+      // Coche azul (120x40)
+      ctx.fillStyle = "blue";
+      ctx.fillRect(x - 60, y - 55, 120, 40);
+
+        // Techo (64x22)
+      ctx.fillRect(x - 35, y - 77, 64, 22);
+
+      // Ruedas negras (solo si hasWheels es true)
+      if (hasWheels) {
+        ctx.fillStyle = "black";
+        [x - 40, x + 40].forEach(wx => {
+          ctx.beginPath();
+          ctx.arc(wx, y - 15, 15, 0, Math.PI * 2);
+          ctx.fill();
+        });
+      }
+    }
+ 
+    function animate() {
+      ctx.clearRect(0, 0, 700, 300);
+
+      // Carretera
+      ctx.strokeStyle = "gray";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(0, 250);
+      ctx.lineTo(700, 250);
+      ctx.stroke();
+
+      // Avanzar despacio y reiniciar al salir
+      x = x > 780 ? -80 : x + 0.7;
+
+      // Dibujar coche (sin ruedas antes de 350, con ruedas después)
+      drawCar(x, 250, x >= 350);
+
+      requestAnimationFrame(animate);
+    }
+
+    animate();
+  </script>
+</body>
+</html>
