@@ -6,12 +6,14 @@
     <title>Alfa Romeo GT</title>
 
     <style>
+    /*CSS DEL BODY*/
     body {
         margin: 0;
         background: #FAFAFA;
         font-family: Arial, Helvetica, sans-serif;
     }
 
+    /*CSS DEL HEADER*/
     .cabecera {
         display: flex;
         align-items: center;
@@ -22,11 +24,13 @@
         margin: 0 auto;
     }
 
+    /*CSS DEL LOGO*/
     .logo {
         width: 200px;
         object-fit: contain;
     }
 
+    /*CSS DEL TITULO PRINCIPAL*/
     .titulo {
         border-left: 2px solid #CF0819;
         padding-left: 30px;
@@ -48,6 +52,7 @@
         color: #101D3D;
     }
 
+    /*CSS DE LA CAJA DEL MEDIO*/
     .caja {
         max-width: 1100px;
         height: 450px;
@@ -55,16 +60,28 @@
         background: #FAFAFA;
         border: 1px solid #D4D4D4;
         border-radius: 4px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /*CSS DEL COCHE*/
+    .coche img {
+        width: 1000px;
+        object-fit: contain;
     }
   </style>
 
 </head>
 <body>
     
+    <!--HEADER-->
     <header class="cabecera">
 
-        <img src="media/logoKbyteSL.png" alt="Logo Alfa Romeo" class="logo">
+        <!--LOGO-->
+        <img src="media/logoKbyteSL.png" alt="logo" class="logo">
 
+        <!--TITULO-->
         <div class="titulo">
         <h1>Proceso de fabricación</h1>
         <h2>ALFA ROMEO GT</h2>
@@ -72,9 +89,18 @@
 
     </header>
 
+    <!--MAIN-->
     <main>
 
-        <div class="caja"></div>
+        <!--CAJA-->
+        <div class="caja">
+
+            <!--COCHE ENTERO-->
+            <div class="coche">
+                <img src="media/coche.png" alt="Coche Alfa Romeo GT">
+            </div>
+
+        </div>
 
     </main>
 
