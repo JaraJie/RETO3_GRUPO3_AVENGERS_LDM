@@ -6,48 +6,57 @@
     <title>Document</title>
     <link rel="stylesheet" href="animacion_Maitane.css">
 </head>
+
 <body>
-    <div id="cabecera">
+    <!--CABECERA-->
+    <header id="cabecera">
         <h1>Animacion para el concurso</h1>
         <h2>Maitane</h2>
-    </div>
+    </header>
 
-    <div id="fabrica">
-        <div class="puesto" id="recepcion">
-            <h3>Recepcion</h3>
-        </div>
+    <!--SECCION MAIN DE LA PAGINA-->
+    <section id="zona_fabrica">
+        <!--DIVISOR DE FABRICA (con los puestos)-->
+        <div id="fabrica">
+            <div class="puesto" id="recepcion">
+                <h3>Recepcion</h3>
+            </div>
 
-        <div class="puesto" id="control_calidad">
-            <h3>Control de calidad</h3>
-        </div>
+            <div class="puesto" id="control_calidad">
+                <h3>Control de calidad</h3>
+            </div>
 
-        <div class="puesto" id="montaje">
-            <h3>Montaje</h3>
-            <div class="coche">
-                <img src="FotosMaitane/carroceria.png" alt="Carroceria de Rayo Macqueen sin ruedas">
+            <div class="puesto" id="montaje">
+                <h3>Montaje</h3>
+                <div class="coche">
+                    <img src="FotosMaitane/carroceria.png" alt="Carroceria de Rayo Macqueen sin ruedas">
+                </div>
             </div>
         </div>
-    </div>
 
-    <div class="puesto" id="revision">
-        <h3>Revision de piezas defectuosas</h3>
-    </div>
-
-    <!--RUEDAS-->
-    <div id="ruedas">
-
-        <div class="rueda" id="rueda">
-            <img src="FotosMaitane/rueda.png" alt="Rueda">
+        <!--El puesto de revision va a parte ya que no se incorpora en el flex-->
+        <div class="puesto" id="revision">
+            <h3>Revision de piezas defectuosas</h3>
         </div>
 
-        <div class="rueda" id="rueda_defectuosa">
-            <img src="FotosMaitane/rueda_defectuosa.png" alt="Rueda defectuosa">
-        </div>
+        <!--RUEDAS-->
+        <div id="rueda">
 
-        <div class="rueda" id="rueda2">
-            <img src="FotosMaitane/rueda.png" alt="Rueda">
-        </div>
-    </div>
+            <div class="rueda" id="rueda1">
+                <img src="FotosMaitane/rueda.png" alt="Rueda">
+            </div>
 
+            <div class="rueda" id="rueda_defectuosa">
+                <img src="FotosMaitane/rueda_defectuosa.png" alt="Rueda defectuosa">
+            </div>
+
+            <div class="rueda" id="rueda2">
+                <img src="FotosMaitane/rueda.png" alt="Rueda">
+            </div>
+        </div>
+    </section>
+
+    <!--Para poder llamar al js-->
+    <script src="animacion_Maitane.js"></script>
 </body>
 </html>
