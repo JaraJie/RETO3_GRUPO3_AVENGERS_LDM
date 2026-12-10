@@ -60,15 +60,112 @@
         background: #FAFAFA;
         border: 1px solid #D4D4D4;
         border-radius: 4px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
+        position: relative;
+        overflow: hidden;
     }
 
     /*CSS DEL COCHE*/
+    .coche {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 1;
+        transition: opacity 1s ease; /*Aparece el contenido smootheado*/
+    }
+
     .coche img {
         width: 1000px;
         object-fit: contain;
+    }
+
+    /*CSS DE PIEZAS DEL COCHE*/
+    .pieza {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        opacity: 0; /*las piezas al inicio serán invisibles*/
+    }
+
+    .pieza img {
+        width: 1000px;
+        object-fit: contain;
+    }
+
+    /*ANIMACION DEL CHASIS*/
+    @keyframes apareceChasis {
+        from {
+            transform: translateY(450px); /*el chasis empezará por debajo*/
+            opacity: 0; /*y será invisible*/
+        }
+
+        to {
+            transform: translateY(0); /*terminará en su posición original*/
+            opacity: 1; /*y será visible*/
+        }
+    }
+
+    /*ANIMACION DE LA CARROCERIA*/
+    @keyframes apareceCarroceria {
+        from {
+            transform: translateY(-450px); /*la carrocería empezará por arriba*/
+            opacity: 0; /*y será invisible*/
+        }
+
+        to {
+            transform: translateY(0); /*terminará en su posición original*/
+            opacity: 1; /*y será visible*/
+        }
+    }
+
+    /*ANIMACION DE LAS RUEDAS*/
+    @keyframes aparecenRuedas {
+        from {
+            transform: translateY(450px); /*las ruedas empezarán por debajo*/
+            opacity: 0; /*y será invisible*/
+        }
+
+        to {
+            transform: translateY(0); /*terminará en su posición original*/
+            opacity: 1; /*y será visible*/
+        }
+    }
+
+    /*DESAPARECE EL COCHE*/
+    .caja:hover .coche {
+        opacity: 0;
+    }
+
+    /*APARECE EL CHASIS*/
+    .caja:hover .chasis {
+        animation-name: apareceChasis;
+        animation-duration: 2s;
+        animation-timing-function: ease; /*smoothing*/
+        animation-delay: 0s; /*para que comience inmediatamente*/
+        animation-fill-mode: forwards; /*mantiene la animación al terminar, me ayude con la IA*/
+    }
+
+    /*APARECE LA CARROCERIA*/
+    .caja:hover .carroceria {
+        animation-name: apareceCarroceria;
+        animation-duration: 2s;
+        animation-timing-function: ease; /*smoothing*/
+        animation-delay: 2s; /*para que comience 2s después, 2s más tarde que el chasis*/
+        animation-fill-mode: forwards; /*mantiene la animación al terminar, me ayude con la IA*/
+    }
+
+    /*APARECEN LAS RUEDAS*/
+    .caja:hover .ruedas {
+        animation-name: aparecenRuedas;
+        animation-duration: 2s;
+        animation-timing-function: ease;
+        animation-delay: 4s; /*para que comience 4s después, 2s más tarde que la carrocería*/
+        animation-fill-mode: forwards; /*mantiene la animación al terminar, me ayude con la IA*/
     }
   </style>
 
@@ -98,6 +195,21 @@
             <!--COCHE ENTERO-->
             <div class="coche">
                 <img src="media/coche.png" alt="Coche Alfa Romeo GT">
+            </div>
+
+            <!--CHASIS-->
+            <div class="pieza chasis">
+                <img src="media/chasis.png" alt="Chasis Alfa Romeo GT">
+            </div>
+
+            <!--CARROCERIA-->
+            <div class="pieza carroceria">
+                <img src="media/carroceria.png" alt="Carroceria Alfa Romeo GT">
+            </div>
+
+            <!--RUEDAS-->
+            <div class="pieza ruedas">
+                <img src="media/rueda.png" alt="Ruedas Alfa Romeo GT">
             </div>
 
         </div>
