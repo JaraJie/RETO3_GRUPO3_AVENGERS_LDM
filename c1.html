@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Montaje de un coche</title>
   <style>
+    h1 {
+      font-family: Impact, Haettenschweiler, sans-serif;
+    }
     .pista {
       position: relative;
       height: 400px;
@@ -37,7 +40,6 @@
       width: 3px;
       height: 25px;
       background: #333;
-      animation: cuerda 10s linear infinite;
     }
     .chasis {
       position: absolute;
@@ -49,17 +51,17 @@
       position: absolute;
       z-index: 2;
       bottom: 120px;
+      left: -320px;
       width: 300px;
       aspect-ratio: 1335 / 412;
       transform: scaleX(-1);
-      animation: recorrido 10s linear infinite;
     }
     .coche img { position: absolute; display: block; }
     .rueda {
       top: 57%;
       width: 17%;
       transform-origin: center;
-      animation: girar-ruedas 10s linear infinite;
+      transform: scale(0);
     }
     .delantera { left: 15%; }
     .trasera { left: 73%; }
@@ -72,7 +74,20 @@
       height: auto;
       transform: scaleX(-1) translateY(-145px);
       transform-origin: center top;
-      animation: montar-y-salir 10s linear infinite;
+    }
+
+    /* Hacer que el hover haga la animacion 1 vez*/
+    .pista.animar .cuerda {
+      animation: cuerda 10s linear 1 ;
+    }
+    .pista.animar .coche {
+      animation: recorrido 10s linear 1 ;
+    }
+    .pista.animar .rueda {
+      animation: girar-ruedas 10s linear 1 ;
+    }
+    .pista.animar .carroceria {
+      animation: montar-y-salir 10s linear 1 ;
     }
 
     @keyframes recorrido {
@@ -97,16 +112,16 @@
     @keyframes girar-ruedas {
       0%, 55% { 
         rotate: 0deg;
-        transform: scale(0)
-       }
+        transform: scale(0);
+      }
       65%, 70% { 
         rotate: 0deg;
-        transform: scale(1)
-       }
+        transform: scale(1);
+      }
       100% { 
         rotate: -1080deg;
         transform: scale(1);
-       }
+      }
     }
     @keyframes cuerda {
       0%, 38% { height: 16px; opacity: 1; }
@@ -117,16 +132,34 @@
 </head>
 <body>
   <h1>Montaje de un coche</h1>
-  <div class="pista">
+
+  <div class="pista" id="pista">
     <div class="cinta"></div>
     <div class="maquina"></div>
     <div class="cuerda"></div>
-    <div class="coche">
+    <div class="coche" id="coche">
       <img class="chasis" src="base_chasis.png" alt="Chasis">
       <img class="rueda delantera" src="Rueda.png" alt="Rueda delantera">
       <img class="rueda trasera" src="Rueda.png" alt="Rueda trasera">
     </div>
     <img class="carroceria" src="carroceria_roja.png" alt="Carrocería suspendida por una cuerda">
   </div>
+
+  <script>
+    const pista = document.getElementById('pista');
+    const coche = document.getElementById('coche');
+
+    // Hover =  inicia la animación si no está ya en marcha
+    pista.addEventListener('mouseenter', () => {
+      if (!pista.classList.contains('animar')) {
+        pista.classList.add('animar');
+      }
+    });
+
+    // Despues de la animacion, quita la clase para dejarla preparada para iniciarlo otra vez
+    coche.addEventListener('animationend', () => {
+      pista.classList.remove('animar');
+    });
+  </script>
 </body>
 </html>
