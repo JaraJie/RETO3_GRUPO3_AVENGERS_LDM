@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    width: 100%;
+    background-color: #FAFAFA;
+}
+
+/*CSS DEL HEADER*/
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: #f1f1f1;
+}
+
+/* ODIFICAR TAMAÑO DE IMG LOGO*/
+.logo img {
+    height: 60px;
+}
+
+/*FLEXBOX DEL MENÚ*/
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/*CSS DE LOS ANCHORS*/
+.menu a {
+    text-decoration: none;
+    font-family: Impact;
+    font-size: 18px;
+    font-weight: 500;
+    color: #101D3D;
+    transition: color .3s ease;
+}
+
+/*CUANDO TENGAS EL RATÓN ENCIMA*/
+.menu a:hover {
+    color: #CF0819;
+}
