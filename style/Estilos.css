@@ -380,7 +380,6 @@ si esta abierto o cerrado y modificarlo segun ello*/
 
 
 /* ==================== Complaint Letter ==================== */
-
 .sender, .receiver {
     display: flex;
     flex-direction: column;
@@ -404,7 +403,4 @@ si esta abierto o cerrado y modificarlo segun ello*/
 .complaint-page {
     margin-left: 5%;
     margin-right: 5%;
-}
-.complaint-page h1 {
-    font-family: system-ui;
 }
