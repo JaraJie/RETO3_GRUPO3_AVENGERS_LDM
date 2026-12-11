@@ -34,5 +34,58 @@
         </nav>
     </header>
 
+     <!--SECCIÓN DE FORMULARIO-->
+    <section class="seccion_form">
+
+        <h1>Digital Needs Assessment Form</h1>
+
+        <p class="info_form">
+            Please complete this form so we can identify your needs and provide the best solution.
+        </p>
+
+        <!--EMPIEZA FORMULARIO-->
+        <form id="form" method="POST">
+
+            <div class="campos">
+
+                <!--NOMBRE Y APELLIDOS-->
+                <label for="nombre">Full Name</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Enter your full name" required>
+
+                <!--EMAIL-->
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <!--TIPO DE SOLICITUD-->
+                <label>Type of Request</label>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio" name="request_type" value="General Enquiry" required>General Enquiry
+                    </label>
+
+                    <label>
+                        <input type="radio" name="request_type" value="Support Request">Support Request
+                    </label>
+
+                </div>
+
+                <!--NECESIDADES-->
+                <label for="needs">What are your main needs?</label>
+                <textarea id="needs" name="needs" placeholder="Describe your needs..." required></textarea>
+                
+                <!--BOTÓN DE ENVIAR-->
+                <div class="contenedor_boton">
+                    <button type="submit" class="boton_enviar">
+                        SUBMIT
+                    </button>
+                </div>
+            
+            </div>
+        </form>
+
+    </section>
+
 </body>
 </html>
