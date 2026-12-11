@@ -9,6 +9,10 @@ body {
     background-color: #FAFAFA;
 }
 
+
+/* ==================== HEADER DE TODOS LOS HTML ==================== */
+
+
 /*CSS DEL HEADER*/
 .header {
     display: flex;
@@ -46,7 +50,7 @@ body {
 }
 
 
-/******************************/
+/* ==================== PÁGINA PRINCIPAL ==================== */
 
 
 /*CSS PORTADA*/
@@ -156,7 +160,7 @@ body {
 }
 
 
-/******************************/
+/* ==================== FORM ==================== */
 
 
 /*CSS DEL FORMULARIO*/
