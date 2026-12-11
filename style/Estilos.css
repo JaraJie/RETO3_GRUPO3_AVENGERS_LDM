@@ -340,10 +340,10 @@ si esta abierto o cerrado y modificarlo segun ello*/
     max-width: 1000px;
     margin: 0 auto 50px;
     padding: 40px;
-    background-color: #101D3D;
+    background-color: #D4D4D4;
     border-radius: 10px;
     text-align: center;
-    color:#FAFAFA;
+    color:#101D3D;
 }
 
 /* TÍTULO DE CONTACTO */
@@ -362,7 +362,7 @@ si esta abierto o cerrado y modificarlo segun ello*/
 /* BOTÓN DE CONTACTO */
 .boton-contacto {
     display: inline-block;
-    background-color: #CF0819;
+    background-color: #101D3D;
     color:#FAFAFA;
     padding: 12px 30px;
     border-radius: 8px;
@@ -374,6 +374,6 @@ si esta abierto o cerrado y modificarlo segun ello*/
 
 /* EFECTO HOVER DEL BOTÓN */
 .boton-contacto:hover {
-    background-color: #830711;
+    background-color: #CF0819;
     transform: scale(1.15);
 }
