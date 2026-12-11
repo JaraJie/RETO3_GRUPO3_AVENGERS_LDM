@@ -90,3 +90,148 @@ body {
     font-size: 30px;
     text-shadow: 0 2px 8px rgba(0,0,0,.7);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*CSS DEL FORMULARIO*/
+.seccion_form {
+    padding: 50px 80px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/*TÍTULO DEL FORMULARIO*/
+.seccion_form h1 {
+    font-size: 42px;
+    color: #101D3D;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+/*INFORMACIÓN DEL FORMULARIO*/
+.info_form {
+    font-size: 18px;
+    color: #101D3D;
+    margin-bottom: 35px;
+}
+
+/*CSS DEL FORMULARIO*/
+#form {
+    background-color: #D4D4D4;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+/*ORGANIZACIÓN DE LOS CAMPOS*/
+.campos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/*CSS DE LOS LABELS*/
+.campos label {
+    color: #101D3D;
+    font-size: 15px;
+}
+
+/*CSS DE LOS INPUT*/
+.campos input {
+    padding: 14px;
+    border: none;
+    border-bottom: 2px solid #101D3D;
+    background-color: #FAFAFA;
+    font-size: 15px;
+}
+
+/*CSS DEL TEXTAREA*/
+.campos textarea {
+    padding: 14px;
+    height: 180px;
+    border: none;
+    border-bottom: 2px solid #101D3D;
+    background-color: #FAFAFA;
+    font-size: 15px;
+}
+
+/*CSS DE RADIO BUTTONS*/
+.radio-group {
+    display: flex;
+    gap: 25px;
+}
+
+/*CSS BOTÓN DE ENVÍO*/
+.contenedor_boton {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 35px;
+}
+
+.boton_enviar {
+    padding: 15px 30px;
+    background-color: #CF0819;
+    color: #FAFAFA;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/*CUANDO TENGAS EL RATÓN ENCIMA DEL BOTÓN*/
+.boton_enviar:hover {
+    background-color: #101D3D;
+}
