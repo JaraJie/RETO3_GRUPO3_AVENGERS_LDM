@@ -247,3 +247,127 @@ body {
 .boton_enviar:hover {
     background-color: #101D3D;
 }
+
+/* ==================== FAQ ==================== */
+
+/* CONTENEDOR PRINCIPAL */
+.faq {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* TÍTULO PRINCIPAL */
+#titulo-faq {
+    text-align: center;
+    font-size: 40px;
+    color: #101D3D;
+    margin-bottom: 20px;
+}
+
+#introduccion-faq {
+    text-align: center;
+    font-size: 18px;
+    color: #101D3D;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+/* CAJAS DE LAS PREGUNTAS */
+.pregunta {
+    background-color: #FAFAFA;
+    border: 1px solid #D4D4D4;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* TEXTO DE LAS PREGUNTAS */
+.faq summary {
+    padding: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #101D3D;
+    cursor: pointer;
+}
+
+/* EFECTO AL PASAR EL RATÓN */
+.pregunta summary:hover {
+    color: #CF0819;
+}
+
+/* RESPUESTAS DEL FAQ */
+.pregunta p {
+    padding: 20px;
+    margin: 0;
+    font-size: 16px;
+    color: #101D3D;
+    line-height: 1.6;
+    border-top: 1px solid #D4D4D4;
+}
+
+/* PREGUNTA ABIERTA */
+/*revisando en Internet he descubierto que con los details y summarys podemos ver
+si esta abierto o cerrado y modificarlo segun ello*/
+.pregunta[open] {
+    border-color: #CF0819;
+}
+
+.pregunta[open] summary {
+    color: #CF0819;
+}
+
+/* ENLACES DE LAS RESPUESTAS */
+.pregunta a {
+    color: #CF0819;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* EFECTO HOVER DE LOS ENLACES */
+.pregunta a:hover {
+    color: #101D3D;
+}
+
+/* SECCIÓN DE CONTACTO */
+.contacto-faq {
+    max-width: 1000px;
+    margin: 0 auto 50px;
+    padding: 40px;
+    background-color: #101D3D;
+    border-radius: 10px;
+    text-align: center;
+    color:#FAFAFA;
+}
+
+/* TÍTULO DE CONTACTO */
+.contacto-faq h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* TEXTO DE CONTACTO */
+.contacto-faq p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* BOTÓN DE CONTACTO */
+.boton-contacto {
+    display: inline-block;
+    background-color: #CF0819;
+    color:#FAFAFA;
+    padding: 12px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* EFECTO HOVER DEL BOTÓN */
+.boton-contacto:hover {
+    background-color: #830711;
+    transform: scale(1.15);
+}
