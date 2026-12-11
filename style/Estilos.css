@@ -380,6 +380,26 @@ si esta abierto o cerrado y modificarlo segun ello*/
 
 
 /* ==================== Complaint Letter ==================== */
+
+
+.seccion_formu h1,
+.seccion_formu .info_formu {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.letter-form {
+    background-color: #D4D4D4;
+    padding: 45px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
 .sender, .receiver {
     display: flex;
     flex-direction: column;
