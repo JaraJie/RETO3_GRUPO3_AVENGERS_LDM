@@ -45,6 +45,10 @@ body {
     color: #CF0819;
 }
 
+
+/***********************************/
+
+
 /*CSS PORTADA*/
 .portada{
     position: relative;
@@ -83,68 +87,86 @@ body {
     font-size: 60px;
     font-weight: 400px;
     letter-spacing: 4px;
-    text-shadow: 0 4px 10px rgba(0,0,0,.7);
+   
 }
 
 .contenido_portada p{
     font-size: 30px;
-    text-shadow: 0 2px 8px rgba(0,0,0,.7);
+   
+}
+
+/* Css para el texto "Que ofrecemos"*/
+.texto{
+    flex: 2;
+}
+
+.texto h2{
+    font-size: 42px;
+    color: #101D3D;
+    margin-bottom: 30px;
+    font-weight: 400;
+    text-align: center;
+}
+
+.texto p{
+    font-size: 20px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/*Css de las tarjetas*/
+.tarjeta{
+    flex: 1;
+    background: #D4D4D4;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+/*PARA QUE CUANDO PASES EL RATON LA TARJETITA SE AGRANDE
+LO BUSQUÉ EN INTERENT*/
+.tarjeta:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,.15);
+}
+
+/*MODIFICAR TAMAÑO DEL EMOTICONO*/
+.icono{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+/*MODIFICAR TEXTO DENTRO DE LA TARJETA*/
+.tarjeta h3{
+    color: #101D3D;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.tarjeta p{
+    color: #101D3D;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/*FLEXBOX PARA LOS SERVICIOS*/
+.servicios{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 80px;
+    margin-top: 40px;
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+/*************************************/
 
 
 /*CSS DEL FORMULARIO*/
