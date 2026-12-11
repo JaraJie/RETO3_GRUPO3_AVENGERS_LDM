@@ -18,7 +18,7 @@ body {
     background-color: #f1f1f1;
 }
 
-/* ODIFICAR TAMAÑO DE IMG LOGO*/
+/*MODIFICAR TAMAÑO DE IMG LOGO*/
 .logo img {
     height: 60px;
 }
@@ -43,4 +43,50 @@ body {
 /*CUANDO TENGAS EL RATÓN ENCIMA*/
 .menu a:hover {
     color: #CF0819;
+}
+
+/*CSS PORTADA*/
+.portada{
+    position: relative;
+    width: 100%;
+    height: 450px;
+    overflow: hidden;
+}
+
+/*MODIFICAR TAMAÑO PORTADA*/
+.imagen_portada{
+    width: 100%;
+    height: 100%;
+}
+
+.imagen_portada img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/*CONTENIDO CENTRADO DEL TEXTO EN LA PORTADA*/
+.contenido_portada{
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+
+    width: 45%;
+    text-align: left;
+    color: #101D3D;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenido_portada h1{
+    font-size: 60px;
+    font-weight: 400px;
+    letter-spacing: 4px;
+    text-shadow: 0 4px 10px rgba(0,0,0,.7);
+}
+
+.contenido_portada p{
+    font-size: 30px;
+    text-shadow: 0 2px 8px rgba(0,0,0,.7);
 }
