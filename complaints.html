@@ -3,36 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Complaints</title>
+    <title>Complaints | Kbytes</title>
     <link rel="stylesheet" href="style/Estilos.css">
 </head>
 <body>
-
-    <!--ENCABEZADO-->
     <header class="header">
-
-        <!--LOGO-->
         <div class="logo">
-            <img 
-            src="media/logoKachow.png" alt="logo" class="logo"
-            >
+            <img src="media/logoKachow.png" alt="Kbytes logo" class="logo">
         </div>
 
-        <!--MENÚ-->
-        <nav class="menu">
-
+        <nav class="menu" aria-label="Main navigation">
             <a href="kbytesl.html">Home</a>
-
             <a href="simulation.html">Simulation</a>
-
             <a href="form.html">Form</a>
-
             <a href="faq.html">FAQ</a>
-
             <a href="complaints.html">Complaints</a>
-
         </nav>
     </header>
 
+    <main class="complaint-page">
+        <h1>Complaint letter</h1>
+
+        <form class="letter-form" action="mailto:" method="post" enctype="text/plain">
+            <section class="address-block sender" aria-label="Sender details">
+                <input id="senderDepartment" name="senderDepartment"
+                    aria-label="Sender Department" placeholder="[Sender Department]">
+                <input id="senderAddress" name="senderAddress"
+                    aria-label="Department address" placeholder="[Department address]">
+                <input id="senderCity" name="senderCity"
+                    aria-label="Sender city" placeholder="[City]">
+                <input id="letterDate" name="letterDate" type="text"
+                    aria-label="Date" placeholder="[Date]">
+            </section>
+
+            <section class="address-block receiver" aria-label="Receiver details">
+                <input id="receiverName" name="receiverName"
+                    aria-label="Receiver name or job title" placeholder="[Receiver name / job title]">
+                <input id="receiverCompany" name="receiverCompany"
+                    aria-label="Company or department" placeholder="[Company / department]">
+                <input id="receiverAddress" name="receiverAddress"
+                    aria-label="Receiver address" placeholder="[Receiver address]">
+                <input id="receiverCity" name="receiverCity"
+                    aria-label="Receiver city" placeholder="[City]">
+            </section>
+
+            <section class="letter" aria-label="Complaint letter body">
+                <p>Dear Sir/Madam,</p>
+
+                <p>
+                    I am writing to complain about
+                    <input class="letter-line" name="subject"
+                        aria-label="The product, service or situation" placeholder="[The Service]">
+                    provided by
+                    <input class="letter-line short" name="company"
+                        aria-label="Company name or department" placeholder="[Company / Department]">
+                    . This matter concerns
+                    <input class="letter-line" name="context"
+                        aria-label="Context, date or reference number" placeholder="[Context / Date / ID]">
+                    .
+                </p>
+
+                <p>
+                    First of all,
+                    <input class="letter-line" name="firstProblem"
+                        aria-label="Describe the problem and date"
+                        placeholder="[Problem's info + Date]">
+                    . Although
+                    <input class="letter-line short" name="staffOrEmail"
+                        aria-label="Email or member of staff" placeholder="[Email or Worker name]">
+                    stated that
+                    <input class="letter-line" name="promised"
+                        aria-label="What had been promised" placeholder="[Promised Service]">
+                    ,
+                    <input class="letter-line" name="actual"
+                        aria-label="What actually happened" placeholder="[Explain what happened]">
+                    .
+                </p>
+
+                <p>
+                    Furthermore,
+                    <input class="letter-line" name="secondProblem"
+                        aria-label="Another relevant problem and example"
+                        placeholder="[Describe other Problem]">
+                    . As a result,
+                    <input class="letter-line" name="impact"
+                        aria-label="How this affected you or your team"
+                        placeholder="[Explain how this affected you]">
+                    . We were
+                    <input class="letter-line short" name="givenTold"
+                        aria-label="Given, told, left or charged" placeholder="[Given / Told / Charged]">
+                    <input class="letter-line" name="moreInformation"
+                        aria-label="More information" placeholder="[More information]">
+                    .
+                </p>
+
+                <p>
+                    I would therefore like to request
+                    <input class="letter-line" name="requestedAction"
+                        aria-label="Specific action or solution requested"
+                        placeholder="[Specific solution]">
+                    . I hope you will take the necessary steps to resolve this matter by
+                    <input class="letter-line short" name="deadline"
+                        aria-label="Date for resolution" placeholder="[Date]">
+                    .
+                </p>
+
+                <p>I look forward to hearing from you soon.</p>
+            </section>
+
+            <div class="closing">
+                <p>Yours faithfully,</p>
+                <div class="field">
+                    <input id="yourName" name="yourName"
+                        aria-label="Your name" placeholder="[Your name]">
+                </div>
+                <div class="field">
+                    <input id="yourEmail" name="yourEmail" type="email"
+                        aria-label="Your email (for the reply)"
+                        placeholder="[Your email (for the reply)]">
+                </div>
+            </div>
+            <br>
+            <div class="submit-row">
+                <button class="boton_enviar" type="submit">Send complaint letter</button>
+            </div>
+
+            <p class="send-note">
+                Your email app will open by pressing the button.
+            </p>
+        </form>
+    </main>
 </body>
 </html>

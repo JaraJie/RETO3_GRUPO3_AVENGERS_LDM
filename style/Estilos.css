@@ -377,3 +377,34 @@ si esta abierto o cerrado y modificarlo segun ello*/
     background-color: #CF0819;
     transform: scale(1.15);
 }
+
+
+/* ==================== Complaint Letter ==================== */
+
+.sender, .receiver {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sender {
+    align-items: flex-end;
+}
+
+.receiver {
+    align-items: flex-start;
+}
+
+.address-block input {
+    width: 250px;
+}
+.letter, .letter input {
+    font-family: system-ui;
+}
+.complaint-page {
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.complaint-page h1 {
+    font-family: system-ui;
+}
