@@ -1,0 +1,45 @@
+.loading {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+/*CSS DE LA FLEXBOX*/
+.loading .contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*CSS TEXTO CARGANDO...*/
+.loading .cargando {
+    color: #101D3D;
+    font-family: Impact;
+    font-size: 18px;
+    letter-spacing: 3px;
+    margin-top: 20px;
+}
+
+/*CSS IMAGEN RUEDA*/
+.loading img {
+        width: 180px;
+        height: 180px;
+        animation-name: rotacion;
+        animation-duration: 1.25s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+    }
+
+/*ANIMACIÓN GIRO RUEDA*/
+@keyframes rotacion {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
