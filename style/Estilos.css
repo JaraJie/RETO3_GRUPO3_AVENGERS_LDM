@@ -424,3 +424,131 @@ si esta abierto o cerrado y modificarlo segun ello*/
     margin-left: 5%;
     margin-right: 5%;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   VISUALIZADOR 3D - ALFA ROMEO GT
+   TODA LA PARTE DE 3D LA HIZO LA IA
+========================================= */
+
+:root {
+    --blanco: #FAFAFA;
+    --gris: #D4D4D4;
+    --azul: #101D3D;
+    --rojo: #CF0819;
+}
+
+/*SECCIÓN PRINCIPAL*/
+
+.seccion_3d {
+    width: 90%;
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 45px 40px;
+    text-align: center;
+
+    background-color: var(--blanco);
+    border-radius: 16px;
+}
+
+/*TÍTULO*/
+
+.seccion_3d h1 {
+    color: var(--azul);
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+/*LÍNEA DECORATIVA*/
+
+.seccion_3d h1::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 5px;
+    margin: 18px auto 20px;
+    background-color: var(--rojo);
+    border-radius: 5px;
+}
+
+/*DESCRIPCIÓN*/
+
+.seccion_3d p {
+    color: var(--azul);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/*VISOR 3D*/
+
+#visor_3d {
+    position: relative;
+    width: 100%;
+    height: 600px;
+
+    background-color: var(--gris);
+    overflow: hidden;
+
+    border: 2px solid var(--azul);
+    border-radius: 14px;
+
+    box-shadow: 0 10px 30px rgba(16, 29, 61, 0.15);
+}
+
+/*CANVAS DE THREE.JS*/
+
+#visor_3d canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    outline: none;
+}
+
+/*MENSAJE DE CARGA*/
+
+#mensaje_carga {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    padding: 20px;
+    color: var(--azul);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/*EFECTO HOVER*/
+
+#visor_3d:hover {
+    border-color: var(--rojo);
+    box-shadow: 0 12px 35px rgba(16, 29, 61, 0.22);
+    transition: all 0.3s ease;
+}
