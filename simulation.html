@@ -46,6 +46,42 @@
 
         <section>
             <!--AQUÍ LA ANIMACIÓN DEL PROCESO DE MONTAJE-->
+            <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Montaje de un coche</title>
+</head>
+<body>
+  <div class="pista" id="pista">
+    <div class="cinta"></div>
+    <div class="maquina"></div>
+    <div class="cuerda"></div>
+    <div class="coche" id="coche">
+      <img class="chasis" src="media/base_chasis.png" alt="Chasis">
+      <img class="rueda delantera" src="media/Rueda.png" alt="Rueda delantera">
+      <img class="rueda trasera" src="media/Rueda.png" alt="Rueda trasera">
+    </div>
+    <img class="carroceria" src="media/carroceria_roja.png" alt="Carrocería suspendida por una cuerda">
+  </div>
+
+  <script>
+    const pista = document.getElementById('pista');
+    const coche = document.getElementById('coche');
+
+    // Hover =  inicia la animación si no está ya en marcha
+    pista.addEventListener('mouseenter', () => {
+      if (!pista.classList.contains('animar')) {
+        pista.classList.add('animar');
+      }
+    });
+
+    // Despues de la animacion, quita la clase para dejarla preparada para iniciarlo otra vez
+    coche.addEventListener('animationend', () => {
+      pista.classList.remove('animar');
+    });
+  </script>
         </section>
 
         <!-- VISUALIZADOR 3D -->

@@ -552,3 +552,124 @@ si esta abierto o cerrado y modificarlo segun ello*/
     box-shadow: 0 12px 35px rgba(16, 29, 61, 0.22);
     transition: all 0.3s ease;
 }
+
+    .pista {
+      position: relative;
+      height: 400px;
+      overflow: hidden;
+      border: 2px solid black;
+      background: #db2938;
+    }
+    .cinta {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 80px;
+      height: 40px;
+      background: repeating-linear-gradient(120deg, black 0 40px, gray 40px 60px);
+    }
+    .maquina {
+      position: absolute;
+      top: 30px;
+      left: calc(50% - 180px);
+      width: 340px;
+      height: 250px;
+      border: 10px solid #424242;
+      border-radius: 10px;
+    }
+    .cuerda {
+      position: absolute;
+      z-index: 4;
+      top: 30px;
+      left: calc(50% - 1px);
+      width: 3px;
+      height: 25px;
+      background: #333;
+    }
+    .chasis {
+      position: absolute;
+      left: 10%;
+      bottom: 0;
+      width: 80%;
+    }
+    .coche {
+      position: absolute;
+      z-index: 2;
+      bottom: 120px;
+      left: -320px;
+      width: 300px;
+      aspect-ratio: 1335 / 412;
+      transform: scaleX(-1);
+    }
+    .coche img { position: absolute; display: block; }
+    .rueda {
+      top: 57%;
+      width: 17%;
+      transform-origin: center;
+      transform: scale(0);
+    }
+    .delantera { left: 15%; }
+    .trasera { left: 73%; }
+    .carroceria {
+      position: absolute;
+      z-index: 3;
+      left: calc(50% - 150px);
+      bottom: 120px;
+      width: 300px;
+      height: auto;
+      transform: scaleX(-1) translateY(-145px);
+      transform-origin: center top;
+    }
+
+    /* Hacer que el hover haga la animacion 1 vez*/
+    .pista.animar .cuerda {
+      animation: cuerda 10s linear 1 ;
+    }
+    .pista.animar .coche {
+      animation: recorrido 10s linear 1 ;
+    }
+    .pista.animar .rueda {
+      animation: girar-ruedas 10s linear 1 ;
+    }
+    .pista.animar .carroceria {
+      animation: montar-y-salir 10s linear 1 ;
+    }
+
+    @keyframes recorrido {
+      0% { left: -320px; }
+      25%, 70% { left: calc(50% - 145px); }
+      100% { left: 100%; }
+    }
+    @keyframes montar-y-salir {
+      0%, 38% {
+        left: calc(50% - 150px);
+        transform: scaleX(-1) translateY(-145px);
+      }
+      48%, 70% {
+        left: calc(50% - 150px);
+        transform: scaleX(-1) translateY(0);
+      }
+      100% {
+        left: 100%;
+        transform: scaleX(-1) translateY(0);
+      }
+    }
+    @keyframes girar-ruedas {
+      0%, 55% { 
+        rotate: 0deg;
+        transform: scale(0);
+      }
+      65%, 70% { 
+        rotate: 0deg;
+        transform: scale(1);
+      }
+      100% { 
+        rotate: -1080deg;
+        transform: scale(1);
+      }
+    }
+    @keyframes cuerda {
+      0%, 38% { height: 16px; opacity: 1; }
+      48%, 55% { height: 160px; opacity: 1; }
+      55%, 100% { height: 160px; opacity: 0; }
+    }
