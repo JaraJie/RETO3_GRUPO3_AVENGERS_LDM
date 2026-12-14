@@ -583,7 +583,7 @@ si esta abierto o cerrado y modificarlo segun ello*/
       top: 30px;
       left: calc(50% - 1px);
       width: 3px;
-      height: 25px;
+      height: 16px;
       background: #333;
     }
     .chasis {
