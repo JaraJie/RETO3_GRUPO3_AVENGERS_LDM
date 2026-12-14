@@ -558,7 +558,7 @@ si esta abierto o cerrado y modificarlo segun ello*/
       height: 400px;
       overflow: hidden;
       border: 2px solid black;
-      background: #db2938;
+      background: #a4a4a4;
     }
     .cinta {
       position: absolute;
