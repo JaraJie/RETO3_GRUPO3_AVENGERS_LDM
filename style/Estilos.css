@@ -678,3 +678,31 @@ si esta abierto o cerrado y modificarlo segun ello*/
       48%, 55% { height: 160px; opacity: 1; }
       55%, 100% { height: 160px; opacity: 0; }
     }
+/* ESTILOS DE SOSTENIBILIDAD */
+.sostenibilidad {
+    padding: 20px;
+    color: #101D3D;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sostenibilidad-desplegar {
+    background: #FAFAFA;
+    border: 1px solid #D4D4D4;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.sostenibilidad-desplegar summary {
+    padding: 20px;
+    color: #101D3D;
+    font-size: 22px;
+    cursor: pointer;
+}
+.sostenibilidad-desplegar p,
+.sostenibilidad-desplegar h3,
+.sostenibilidad-desplegar h4,
+.sostenibilidad-desplegar ul,
+.sostenibilidad-desplegar table {
+    margin: 20px;
+    line-height: 1.6;
+}
