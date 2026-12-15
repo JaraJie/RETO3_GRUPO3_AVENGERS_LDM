@@ -251,6 +251,11 @@ body {
 .boton_enviar:hover {
     background-color: #101D3D;
 }
+/*AUDIO PODCAST*/
+audio {
+    display: block; 
+    margin: 0 auto;
+}
 
 
 /* ==================== FAQ ==================== */
