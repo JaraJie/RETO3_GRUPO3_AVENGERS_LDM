@@ -234,8 +234,22 @@ body {
 /*CSS BOTÓN DE ENVÍO*/
 .contenedor_boton {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
+    align-items: center;
     margin-top: 35px;
+}
+
+.boton_form {
+    padding: 15px 30px;
+    background-color: #101D3D;
+    color: #FAFAFA;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boton_form:hover {
+    background-color: #CF0819;
 }
 
 .boton_enviar {
